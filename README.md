@@ -12,8 +12,7 @@ The projects focus on low-level programming, register-level configuration, and p
 * **Microcontroller:** Tiva C Series TM4C123G Development Board (ARM Cortex-M4)
 * **Development Environment:** IAR Embedded Workbench
 * **Test & Measurement Equipment:** Oscilloscopes, Digital Multimeters
-* **Peripherals & Protocols:** GPIO, UART, ADC, Analog Comparator, Timers & Interrupts, OLED Display
-
+* **Peripherals & Protocols:** GPIO, UART, ADC, Analog Comparator, I2C, Timers & Interrupts, OLED Display, SensorLib, and GRLIB
 ---
 
 ## 📁 Repository Structure
@@ -27,6 +26,7 @@ The projects focus on low-level programming, register-level configuration, and p
 ├── myTimersAssembly/         # Lab 5 - Hardware timer configuration and ISR handling using assembly
 ├── myInterrupts/             # Lab 6 - Interrupt-driven UART, GPIO, and analog comparator
 ├── myStepperMotor/           # Lab 7 - Stepper motor control using timers, GPIO, ADC, and UART
+├── lab8/                     # Lab 8 - MPU-9150 accelerometer bubble-level game
 └── common/                   # Shared header files, startup files, and driver libraries
 ```
 
@@ -67,6 +67,16 @@ The projects focus on low-level programming, register-level configuration, and p
 * **Follower Mode:** Use the ADC to read a potentiometer and rotate the stepper motor proportionally to the potentiometer’s position over approximately one full rotation.
 * **Drive Patterns:** Implement two stepper-motor drive patterns, such as full-step, half-step, or wave drive, and allow the pattern to be changed during runtime.
 * **Safety and Verification:** Use the ULN2803A to drive the motor coils, connect the motor’s common wires to a 6 V supply, share a common ground with the microcontroller, and verify GPIO drive signals with the Analog Discovery before connecting the motor.
+
+### Lab 8: 3-Axis Accelerometer Mini-Game
+* **Objective:** Interface with the MPU-9150 accelerometer on the DK-TM4C123G board using TivaWare SensorLib and create a bubble-level-style game.
+* **Key Concepts:** I2C communication, SensorLib callbacks, accelerometer data acquisition, moving averages, OLED graphics, timer interrupts, UART commands, and embedded game-state management.
+* **Hardware and Libraries:** DK-TM4C123G board, onboard MPU-9150 motion sensor, OLED display, TivaWare SensorLib, and Graphics Library (GRLIB).
+* **Numerical Mode:** Continuously read the accelerometer and display the current X, Y, and Z acceleration data on the OLED and/or through UART.
+* **Graphic Game Mode:** Display a cross and a moving bubble on the OLED. The bubble position is controlled by averaged accelerometer readings.
+* **Game Functionality:** Run each game session for 30 seconds, display the remaining time and score, and increase the score whenever the bubble center matches the cross.
+* **User Controls:** Provide a menu option to switch between numerical data and graphic game mode, display a credits screen at startup and on demand, and restart the game through a UART command or pushbutton.
+* **Interrupts and Communication:** Use the I2C3 interrupt service routine and MPU-9150 callback system to receive sensor data efficiently. Use a one-second timer interrupt to manage the game countdown.
   
 ## 🚀 Getting Started
 
