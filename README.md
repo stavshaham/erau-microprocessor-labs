@@ -12,7 +12,7 @@ The projects focus on low-level programming, register-level configuration, and p
 * **Microcontroller:** Tiva C Series TM4C123G Development Board (ARM Cortex-M4)
 * **Development Environment:** IAR Embedded Workbench
 * **Test & Measurement Equipment:** Oscilloscopes, Digital Multimeters
-* **Peripherals & Protocols:** GPIO, UART, Analog-to-Digital Converter (ADC), Timers & Interrupts
+* **Peripherals & Protocols:** GPIO, UART, ADC, Analog Comparator, Timers & Interrupts, OLED Display
 
 ---
 
@@ -25,6 +25,7 @@ The projects focus on low-level programming, register-level configuration, and p
 ├── my_ADC_lab3/              # Lab 3 - Analog signal sampling and conversion
 ├── myTimers/                 # Lab 4 - Hardware timer configuration and ISR handling
 ├── myTimersAssembly/         # Lab 5 - Hardware timer configuration and ISR handling using assembly
+├── myInterrupts/             # Lab 6 - Interrupt-driven UART, GPIO, and analog comparator
 └── common/                   # Shared header files, startup files, and driver libraries
 ```
 
@@ -49,6 +50,10 @@ The projects focus on low-level programming, register-level configuration, and p
 ### Lab 5: Assembly Language (ISR)
 * **Objective:** Optimizing the ISR from Lab 4 using assembly, and getting rid of branching, MOVS, and ADDS.
 * **Key Concepts:** Implement assembly knowledge learned in class on a microcontroller.
+
+### Lab 6: Peripheral Interrupts and Analog Comparator
+* **Objective:** Implement interrupt-driven processing for UART input, GPIO pushbuttons, and the TM4C123G analog comparator.
+* **Key Concepts:** Interrupt Service Routines (ISRs), NVIC configuration, static and dynamic interrupt-vector registration, GPIO interrupts, UART interrupts, analog voltage crossings, and interrupt-driven I/O.
 ## 🚀 Getting Started
 
 ### Prerequisites
