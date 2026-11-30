@@ -26,6 +26,7 @@ The projects focus on low-level programming, register-level configuration, and p
 ├── myTimers/                 # Lab 4 - Hardware timer configuration and ISR handling
 ├── myTimersAssembly/         # Lab 5 - Hardware timer configuration and ISR handling using assembly
 ├── myInterrupts/             # Lab 6 - Interrupt-driven UART, GPIO, and analog comparator
+├── myStepperMotor/           # Lab 7 - Stepper motor control using timers, GPIO, ADC, and UART
 └── common/                   # Shared header files, startup files, and driver libraries
 ```
 
@@ -54,6 +55,19 @@ The projects focus on low-level programming, register-level configuration, and p
 ### Lab 6: Peripheral Interrupts and Analog Comparator
 * **Objective:** Implement interrupt-driven processing for UART input, GPIO pushbuttons, and the TM4C123G analog comparator.
 * **Key Concepts:** Interrupt Service Routines (ISRs), NVIC configuration, static and dynamic interrupt-vector registration, GPIO interrupts, UART interrupts, analog voltage crossings, and interrupt-driven I/O.
+* **Hardware:** DK-TM4C123G board, pushbuttons, potentiometer, photodiode, OLED display, and onboard LED.
+* **Functionality:** Display a startup splash screen, blink an LED as a heartbeat, count pushbutton presses, process UART menu commands, and detect rising or falling analog signals using the comparator.
+* **Additional Requirements:** Configure interrupt vectors both statically through `startup_ewarm.c` and dynamically using `IntRegister()`. Display the button count, last button pressed, analog crossing count, and bright/dark status on the OLED.
+
+### Lab 7: Stepper Motor Operations
+* **Objective:** Control a four-phase unipolar stepper motor using the TM4C123G Development Board in constant-velocity and potentiometer-follower modes.
+* **Key Concepts:** Timer interrupts, GPIO output buses, ADC sampling, UART commands, motor drive sequences, RPM calculations, and external motor-driver circuits.
+* **Hardware:** DK-TM4C123G board, Applied Motion 5017-013 stepper motor, ULN2803A Darlington transistor array, potentiometer, 6 V power supply, OLED display, and Analog Discovery.
+* **Constant-Velocity Mode:** Rotate the motor forward or backward at a selected RPM, increase or decrease the speed through UART commands, display the current RPM on the OLED, switch between two drive patterns, and stop the motor by deactivating all coils.
+* **Follower Mode:** Use the ADC to read a potentiometer and rotate the stepper motor proportionally to the potentiometer’s position over approximately one full rotation.
+* **Drive Patterns:** Implement two stepper-motor drive patterns, such as full-step, half-step, or wave drive, and allow the pattern to be changed during runtime.
+* **Safety and Verification:** Use the ULN2803A to drive the motor coils, connect the motor’s common wires to a 6 V supply, share a common ground with the microcontroller, and verify GPIO drive signals with the Analog Discovery before connecting the motor.
+  
 ## 🚀 Getting Started
 
 ### Prerequisites
