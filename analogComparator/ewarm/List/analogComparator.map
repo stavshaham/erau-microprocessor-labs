@@ -1,0 +1,347 @@
+###############################################################################
+#
+# IAR ELF Linker V7.40.3.8902/W32 for ARM                 03/Nov/2026  15:14:03
+# Copyright 2007-2015 IAR Systems AB.
+#
+#    Output file  =  
+#        C:\Users\shahams\Desktop\TivaWare_C_Series-2.1.4.178\examples\boards\dk-tm4c123g\analogComparator\ewarm\Exe\analogComparator.out
+#    Map file     =  
+#        C:\Users\shahams\Desktop\TivaWare_C_Series-2.1.4.178\examples\boards\dk-tm4c123g\analogComparator\ewarm\List\analogComparator.map
+#    Command line =  
+#        C:\Users\shahams\Desktop\TivaWare_C_Series-2.1.4.178\examples\boards\dk-tm4c123g\analogComparator\ewarm\Obj\analogComparator.o
+#        C:\Users\shahams\Desktop\TivaWare_C_Series-2.1.4.178\examples\boards\dk-tm4c123g\analogComparator\ewarm\Obj\cfal96x64x16.o
+#        C:\Users\shahams\Desktop\TivaWare_C_Series-2.1.4.178\driverlib\ewarm\Exe\driverlib.a
+#        C:\Users\shahams\Desktop\TivaWare_C_Series-2.1.4.178\grlib\ewarm\Exe\grlib.a
+#        C:\Users\shahams\Desktop\TivaWare_C_Series-2.1.4.178\examples\boards\dk-tm4c123g\analogComparator\ewarm\Obj\startup_ewarm.o
+#        --redirect _Printf=_PrintfTiny --redirect _Scanf=_ScanfSmall -o
+#        C:\Users\shahams\Desktop\TivaWare_C_Series-2.1.4.178\examples\boards\dk-tm4c123g\analogComparator\ewarm\Exe\analogComparator.out
+#        --map
+#        C:\Users\shahams\Desktop\TivaWare_C_Series-2.1.4.178\examples\boards\dk-tm4c123g\analogComparator\ewarm\List\analogComparator.map
+#        --config
+#        C:\Users\shahams\Desktop\TivaWare_C_Series-2.1.4.178\examples\boards\dk-tm4c123g\analogComparator\analogComparator.icf
+#        --semihosting --entry __iar_program_start --vfe
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__SystemLibrary = DLib
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A1":  place at start of [0x00000000-0x0003ffff] { ro section .intvec };
+"P1":  place in [from 0x00000000 to 0x0003ffff] { ro };
+"A2":  place at start of [0x20000000-0x20007fff] { section VTABLE };
+"P2":  place in [from 0x20000000 to 0x20007fff] { rw, block HEAP };
+
+  Section            Kind        Address    Size  Object
+  -------            ----        -------    ----  ------
+"A1":                                      0x26c
+  .intvec            const    0x00000000   0x26c  startup_ewarm.o [1]
+                            - 0x0000026c   0x26c
+
+"P1":                                     0x2274
+  .text              ro code  0x0000026c   0x890  analogComparator.o [1]
+  .text              ro code  0x00000afc    0xbe  uart.o [4]
+  .text              ro code  0x00000bba     0xa  xsprout.o [3]
+  .text              ro code  0x00000bc4   0x1ea  gpio.o [4]
+  .text              ro code  0x00000db0    0xb8  interrupt.o [4]
+  .text              ro code  0x00000e68   0x4ea  string.o [5]
+  .text              ro code  0x00001354    0x34  sprintf.o [3]
+  .text              ro code  0x00001388    0x32  comp.o [4]
+  .text              ro code  0x000013bc    0x10  fpu.o [4]
+  .text              ro code  0x000013cc   0x59c  cfal96x64x16.o [1]
+  .text              ro code  0x00001968    0x78  context.o [5]
+  .text              ro code  0x000019e0    0xb2  rectangle.o [5]
+  .text              ro code  0x00001a94   0x1f0  sysctl.o [4]
+  .text              ro code  0x00001c84    0x10  cpu.o [4]
+  .text              ro code  0x00001c94   0x14e  xprintftiny.o [3]
+  .text              ro code  0x00001de4    0x36  strlen.o [7]
+  .rodata            const    0x00001e1c   0x3c0  fontfixed6x8.o [5]
+  .rodata            const    0x000021dc    0x64  analogComparator.o [1]
+  .text              ro code  0x00002240    0x40  zero_init3.o [7]
+  .text              ro code  0x00002280    0x2c  copy_init3.o [7]
+  .rodata            const    0x000022ac    0x28  cfal96x64x16.o [1]
+  .text              ro code  0x000022d4    0x28  data_init.o [7]
+  .text              ro code  0x000022fc    0x22  fpinit_M.o [6]
+  .iar.init_table    const    0x00002320    0x2c  - Linker created -
+  .text              ro code  0x0000234c    0x1e  startup_ewarm.o [1]
+  .text              ro code  0x0000236a     0xc  cstartup_M.o [7]
+  .text              ro code  0x00002378    0x1a  cmain.o [7]
+  .text              ro code  0x00002392     0x4  low_level_init.o [3]
+  .text              ro code  0x00002396     0x4  exit.o [3]
+  .text              ro code  0x0000239c     0xa  cexit.o [7]
+  .text              ro code  0x000023a8    0x14  exit.o [8]
+  .rodata            const    0x000023bc    0x1c  analogComparator.o [1]
+  .rodata            const    0x000023d8    0x1c  analogComparator.o [1]
+  .rodata            const    0x000023f4    0x14  analogComparator.o [1]
+  .rodata            const    0x00002408    0x14  analogComparator.o [1]
+  .rodata            const    0x0000241c    0x10  analogComparator.o [1]
+  .rodata            const    0x0000242c    0x10  analogComparator.o [1]
+  .rodata            const    0x0000243c    0x10  analogComparator.o [1]
+  .rodata            const    0x0000244c    0x10  analogComparator.o [1]
+  .rodata            const    0x0000245c    0x10  analogComparator.o [1]
+  .rodata            const    0x0000246c    0x10  analogComparator.o [1]
+  .rodata            const    0x0000247c    0x10  analogComparator.o [1]
+  .rodata            const    0x0000248c    0x10  analogComparator.o [1]
+  .rodata            const    0x0000249c     0xc  analogComparator.o [1]
+  .rodata            const    0x000024a8     0xc  analogComparator.o [1]
+  .rodata            const    0x000024b4     0x8  analogComparator.o [1]
+  .rodata            const    0x000024bc     0x8  analogComparator.o [1]
+  .text              ro code  0x000024c4     0x8  charmap.o [5]
+  .rodata            const    0x000024cc     0x0  zero_init3.o [7]
+  .rodata            const    0x000024cc     0x0  copy_init3.o [7]
+  Initializer bytes  const    0x000024cc    0x14  <for P2 s0>
+                            - 0x000024e0  0x2274
+
+"A2":                                      0x26c
+  VTABLE             zero     0x20000000   0x26c  interrupt.o [4]
+                            - 0x2000026c   0x26c
+
+"P2":                                      0x458
+  P2 s0                       0x2000026c    0x14  <Init block>
+    .data            inited   0x2000026c    0x14  cfal96x64x16.o [1]
+  .bss               zero     0x20000280    0x2c  analogComparator.o [1]
+  .bss               zero     0x200002ac     0xc  analogComparator.o [1]
+  .bss               zero     0x200002b8     0x4  analogComparator.o [1]
+  .bss               zero     0x200002bc     0x4  context.o [5]
+  .bss               zero     0x200002c0     0x1  analogComparator.o [1]
+  .bss               zero     0x200002c1     0x1  analogComparator.o [1]
+  .noinit            uninit   0x200002c4   0x400  startup_ewarm.o [1]
+                            - 0x200006c4   0x458
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address     Size
+          -------     ----
+Zero (__iar_zero_init3)
+    2 destination ranges, total size 0x2ae:
+          0x20000000  0x26c
+          0x20000280   0x42
+
+Copy (__iar_copy_init3)
+    1 source range, total size 0x14:
+          0x000024cc   0x14
+    1 destination range, total size 0x14:
+          0x2000026c   0x14
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module              ro code  ro data  rw data
+    ------              -------  -------  -------
+C:\Users\shahams\Desktop\TivaWare_C_Series-2.1.4.178\examples\boards\dk-tm4c123g\analogComparator\ewarm\Obj: [1]
+    analogComparator.o    2 192      364       62
+    cfal96x64x16.o        1 436       60       20
+    startup_ewarm.o          30      620    1 024
+    ---------------------------------------------
+    Total:                3 658    1 044    1 106
+
+command line: [2]
+    ---------------------------------------------
+    Total:
+
+dl7M_tln.a: [3]
+    exit.o                    4
+    low_level_init.o          4
+    sprintf.o                52
+    xprintftiny.o           334
+    xsprout.o                10
+    ---------------------------------------------
+    Total:                  404
+
+driverlib.a: [4]
+    comp.o                   50
+    cpu.o                    16
+    fpu.o                    16
+    gpio.o                  490
+    interrupt.o             184               620
+    sysctl.o                496
+    uart.o                  190
+    ---------------------------------------------
+    Total:                1 442               620
+
+grlib.a: [5]
+    charmap.o                 8
+    context.o               120                 4
+    fontfixed6x8.o                   960
+    rectangle.o             178
+    string.o              1 258
+    ---------------------------------------------
+    Total:                1 564      960        4
+
+m7M_tls.a: [6]
+    fpinit_M.o               34
+    ---------------------------------------------
+    Total:                   34
+
+rt7M_tl.a: [7]
+    cexit.o                  10
+    cmain.o                  26
+    copy_init3.o             44
+    cstartup_M.o             12
+    data_init.o              40
+    strlen.o                 54
+    zero_init3.o             64
+    ---------------------------------------------
+    Total:                  250
+
+shb_l.a: [8]
+    exit.o                   20
+    ---------------------------------------------
+    Total:                   20
+
+    Gaps                     16        4        2
+    Linker created                    44
+-------------------------------------------------
+    Grand Total:          7 388    2 052    1 732
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                      Address   Size  Type      Object
+-----                      -------   ----  ----      ------
+.iar.init_table$$Base   0x00002320          --   Gb  - Linker created -
+.iar.init_table$$Limit  0x0000234c          --   Gb  - Linker created -
+?main                   0x00002379         Code  Gb  cmain.o [7]
+AnalogIntHandler        0x0000053b   0x5c  Code  Gb  analogComparator.o [1]
+ButtonIntHandler        0x000002c9  0x272  Code  Gb  analogComparator.o [1]
+CFAL96x64x16ColorTranslate
+                        0x000017bd   0x18  Code  Lc  cfal96x64x16.o [1]
+CFAL96x64x16Flush       0x000017d5    0x2  Code  Lc  cfal96x64x16.o [1]
+CFAL96x64x16Init        0x000017d7  0x15a  Code  Gb  cfal96x64x16.o [1]
+CFAL96x64x16LineDrawH   0x0000162b   0xa2  Code  Lc  cfal96x64x16.o [1]
+CFAL96x64x16LineDrawV   0x000016cd   0xc2  Code  Lc  cfal96x64x16.o [1]
+CFAL96x64x16PixelDraw   0x0000145d   0x40  Code  Lc  cfal96x64x16.o [1]
+CFAL96x64x16PixelDrawMultiple
+                        0x0000149d  0x18e  Code  Lc  cfal96x64x16.o [1]
+CFAL96x64x16RectFill    0x0000178f   0x2e  Code  Lc  cfal96x64x16.o [1]
+CFAL96x64x16WriteCommand
+                        0x000013cd   0x48  Code  Lc  cfal96x64x16.o [1]
+CFAL96x64x16WriteData   0x00001415   0x48  Code  Lc  cfal96x64x16.o [1]
+CPUcpsid                0x00001c85    0x8  Code  Gb  cpu.o [4]
+CPUcpsie                0x00001c8d    0x8  Code  Gb  cpu.o [4]
+ComparatorConfigure     0x00001389    0x8  Code  Gb  comp.o [4]
+ComparatorIntClear      0x000013b1    0xa  Code  Gb  comp.o [4]
+ComparatorIntEnable     0x000013a1   0x10  Code  Gb  comp.o [4]
+ComparatorValueGet      0x00001391   0x10  Code  Gb  comp.o [4]
+FPULazyStackingEnable   0x000013bd    0xc  Code  Gb  fpu.o [4]
+FaultISR                0x00002367    0x2  Code  Lc  startup_ewarm.o [1]
+GPIODirModeSet          0x00000bc5   0x28  Code  Gb  gpio.o [4]
+GPIOIntClear            0x00000d3d    0x6  Code  Gb  gpio.o [4]
+GPIOIntEnable           0x00000d37    0x6  Code  Gb  gpio.o [4]
+GPIOIntTypeSet          0x00000bed   0x4c  Code  Gb  gpio.o [4]
+GPIOPadConfigSet        0x00000c39   0xfe  Code  Gb  gpio.o [4]
+GPIOPinRead             0x00000d43    0x6  Code  Gb  gpio.o [4]
+GPIOPinTypeGPIOInput    0x00000d53   0x14  Code  Gb  gpio.o [4]
+GPIOPinTypeGPIOOutput   0x00000d67    0xa  Code  Gb  gpio.o [4]
+GPIOPinTypeUART         0x00000d8b   0x14  Code  Gb  gpio.o [4]
+GPIOPinWrite            0x00000d49    0x6  Code  Gb  gpio.o [4]
+GrContextFontSet        0x0000134f    0x4  Code  Gb  string.o [5]
+GrContextInit           0x00001969   0x5e  Code  Gb  context.o [5]
+GrDefaultStringRenderer
+                        0x00000ee9   0xb2  Code  Gb  string.o [5]
+GrFontBaselineGet       0x00001241   0x18  Code  Gb  string.o [5]
+GrFontCodepageGet       0x000012f3   0x1c  Code  Gb  string.o [5]
+GrFontGlyphDataGet      0x0000126f   0x84  Code  Gb  string.o [5]
+GrFontGlyphRender       0x00000fcb  0x21e  Code  Gb  string.o [5]
+GrFontInfoGet           0x00001217   0x2a  Code  Gb  string.o [5]
+GrMapISO8859_1_Unicode  0x000024c5    0x8  Code  Gb  charmap.o [5]
+GrRectFill              0x000019e1   0xb2  Code  Gb  rectangle.o [5]
+GrStringDraw            0x00000ed3   0x16  Code  Gb  string.o [5]
+GrStringNextCharGet     0x00000f9b   0x30  Code  Gb  string.o [5]
+GrStringWidthGet        0x00000e69   0x6a  Code  Gb  string.o [5]
+IntDefaultHandler       0x00002369    0x2  Code  Lc  startup_ewarm.o [1]
+IntEnable               0x00000ded   0x56  Code  Gb  interrupt.o [4]
+IntMasterDisable        0x00000db9    0x6  Code  Gb  interrupt.o [4]
+IntMasterEnable         0x00000db1    0x8  Code  Gb  interrupt.o [4]
+IntRegister             0x00000dc7   0x26  Code  Gb  interrupt.o [4]
+NmiSR                   0x00002365    0x2  Code  Lc  startup_ewarm.o [1]
+Region$$Table$$Base     0x00002320          --   Gb  - Linker created -
+Region$$Table$$Limit    0x0000234c          --   Gb  - Linker created -
+ResetISR                0x0000234d   0x14  Code  Gb  startup_ewarm.o [1]
+SysCtlClockGet          0x00001ad9  0x110  Code  Gb  sysctl.o [4]
+SysCtlDelay             0x00001ad1    0x8  Code  Gb  sysctl.o [4]
+SysCtlPeripheralEnable  0x00001ab5    0x8  Code  Gb  sysctl.o [4]
+SysCtlPeripheralReady   0x00001a95    0x8  Code  Gb  sysctl.o [4]
+UARTCharGetNonBlocking  0x00000b95    0xe  Code  Gb  uart.o [4]
+UARTCharPut             0x00000ba3    0xa  Code  Gb  uart.o [4]
+UARTCharsAvail          0x00000b85    0x6  Code  Gb  uart.o [4]
+UARTConfigSetExpClk     0x00000afd   0x4c  Code  Gb  uart.o [4]
+UARTDisable             0x00000b63   0x1e  Code  Gb  uart.o [4]
+UARTEnable              0x00000b49   0x1a  Code  Gb  uart.o [4]
+UARTIntClear            0x00000bb7    0x4  Code  Gb  uart.o [4]
+UARTIntHandler          0x0000026d   0x3e  Code  Gb  analogComparator.o [1]
+UARTIntStatus           0x00000bad    0xa  Code  Gb  uart.o [4]
+UARTSend                0x000002ab   0x1e  Code  Gb  analogComparator.o [1]
+UpdateContextCharMapping
+                        0x0000130f   0x40  Code  Lc  string.o [5]
+_PrintfTiny             0x00001cad  0x136  Code  Gb  xprintftiny.o [3]
+_SProut                 0x00000bbb    0xa  Code  Gb  xsprout.o [3]
+__cmain                 0x00002379         Code  Gb  cmain.o [7]
+__exit                  0x000023a9   0x14  Code  Gb  exit.o [8]
+__iar_copy_init3        0x00002281   0x2c  Code  Gb  copy_init3.o [7]
+__iar_data_init3        0x000022d5   0x28  Code  Gb  data_init.o [7]
+__iar_init_vfp          0x000022fd         Code  Gb  fpinit_M.o [6]
+__iar_program_start     0x0000236b         Code  Gb  cstartup_M.o [7]
+__iar_zero_init3        0x00002241   0x40  Code  Gb  zero_init3.o [7]
+__low_level_init        0x00002393    0x4  Code  Gb  low_level_init.o [3]
+__vector_table          0x00000000  0x26c  Data  Gb  startup_ewarm.o [1]
+_call_main              0x00002385         Code  Gb  cmain.o [7]
+_exit                   0x0000239d         Code  Gb  cexit.o [7]
+_main                   0x0000238f         Code  Gb  cmain.o [7]
+counter                 0x200002b8    0x4  Data  Gb  analogComparator.o [1]
+exit                    0x00002397    0x4  Code  Gb  exit.o [3]
+g_pfnRAMVectors         0x20000000  0x26c  Data  Lc  interrupt.o [4]
+g_psDefaultCodePointMapTable
+                        0x000019d0   0x10  Data  Gb  context.o [5]
+g_psGrLibDefaults       0x200002bc    0x4  Data  Lc  context.o [5]
+g_pui32EnRegs           0x00000e54   0x14  Data  Lc  interrupt.o [4]
+g_pui32Xtals            0x00001c18   0x6c  Data  Lc  sysctl.o [4]
+g_pui8FontFixed6x8Data  0x00001e1c  0x2f8  Data  Lc  fontfixed6x8.o [5]
+g_sCFAL96x64x16         0x000022ac   0x28  Data  Gb  cfal96x64x16.o [1]
+g_sContext              0x20000280   0x2c  Data  Gb  analogComparator.o [1]
+g_sFontFixed6x8         0x00002114   0xc8  Data  Gb  fontfixed6x8.o [5]
+g_ui8DisplayInitCommands
+                        0x2000026c   0x14  Data  Lc  cfal96x64x16.o [1]
+isFlashEnabled          0x200002c0    0x1  Data  Gb  analogComparator.o [1]
+isSplashScreen          0x200002c1    0x1  Data  Gb  analogComparator.o [1]
+main                    0x0000059d  0x43c  Code  Gb  analogComparator.o [1]
+out                     0x00001c95   0x18  Code  Lc  xprintftiny.o [3]
+print_menu              0x00000a1f   0x2c  Code  Gb  analogComparator.o [1]
+process_menu            0x000009d9   0x46  Code  Gb  analogComparator.o [1]
+pui32Stack              0x200002c4  0x400  Data  Lc  startup_ewarm.o [1]
+showCounter             0x200002ac    0xc  Data  Gb  analogComparator.o [1]
+sprintf                 0x00001355   0x34  Code  Gb  sprintf.o [3]
+strlen                  0x00001de5         Code  Gb  strlen.o [7]
+
+
+[1] = C:\Users\shahams\Desktop\TivaWare_C_Series-2.1.4.178\examples\boards\dk-tm4c123g\analogComparator\ewarm\Obj
+[2] = command line
+[3] = dl7M_tln.a
+[4] = driverlib.a
+[5] = grlib.a
+[6] = m7M_tls.a
+[7] = rt7M_tl.a
+[8] = shb_l.a
+
+  7 388 bytes of readonly  code memory
+  2 052 bytes of readonly  data memory
+  1 732 bytes of readwrite data memory
+
+Errors: none
+Warnings: none
