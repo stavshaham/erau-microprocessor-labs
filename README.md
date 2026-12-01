@@ -12,7 +12,7 @@ The projects focus on low-level programming, register-level configuration, and p
 * **Microcontroller:** Tiva C Series TM4C123G Development Board (ARM Cortex-M4)
 * **Development Environment:** IAR Embedded Workbench
 * **Test & Measurement Equipment:** Oscilloscopes, Digital Multimeters
-* **Peripherals & Protocols:** GPIO, UART, ADC, Analog Comparator, I2C, Timers & Interrupts, OLED Display, SensorLib, and GRLIB
+* **Peripherals & Protocols:** GPIO, UART, ADC, Analog Comparator, I2C, PWM, Timers & Interrupts, OLED Display, SensorLib, GRLIB, and Servo Control
 ---
 
 ## 📁 Repository Structure
@@ -27,6 +27,7 @@ The projects focus on low-level programming, register-level configuration, and p
 ├── myInterrupts/             # Lab 6 - Interrupt-driven UART, GPIO, and analog comparator
 ├── myStepperMotor/           # Lab 7 - Stepper motor control using timers, GPIO, ADC, and UART
 ├── lab8/                     # Lab 8 - MPU-9150 accelerometer bubble-level game
+├── robotic_arm/              # Class project - UART-controlled robotic arm using PWM servos
 └── common/                   # Shared header files, startup files, and driver libraries
 ```
 
@@ -77,6 +78,22 @@ The projects focus on low-level programming, register-level configuration, and p
 * **Game Functionality:** Run each game session for 30 seconds, display the remaining time and score, and increase the score whenever the bubble center matches the cross.
 * **User Controls:** Provide a menu option to switch between numerical data and graphic game mode, display a credits screen at startup and on demand, and restart the game through a UART command or pushbutton.
 * **Interrupts and Communication:** Use the I2C3 interrupt service routine and MPU-9150 callback system to receive sensor data efficiently. Use a one-second timer interrupt to manage the game countdown.
+
+## 🤖 Class Project: Robotic Arm
+
+This project was completed as an additional class exercise and is not part of the official laboratory sequence. It applies several microcontroller concepts to control a multi-servo robotic arm using the TM4C123G board.
+
+* **Objective:** Control a robotic arm through UART commands by generating PWM signals for multiple servo motors.
+* **Hardware and Software:** TM4C123G Development Board, four servo motors, OLED display, UART terminal, TivaWare Peripheral Driver Library, and PWM peripherals.
+* **Servo Control:** The project controls four servo functions:
+  * Forward and backward movement
+  * Left and right movement
+  * Up and down movement
+  * Opening and closing the claw
+* **UART Interface:** Commands received through UART adjust each servo position incrementally. The terminal menu provides commands for movement, claw control, menu display, and clearing the terminal.
+* **PWM Configuration:** PWM generators are configured to produce the timing signals required by the servo motors. Each servo has a defined position range to prevent movement beyond its intended limits.
+* **OLED Feedback:** The OLED displays the robotic-arm project title and UART connection instructions.
+* **Key Concepts:** UART interrupts, PWM generation, servo positioning, command processing, peripheral initialization, and embedded-system hardware control.
   
 ## 🚀 Getting Started
 
